@@ -27,7 +27,7 @@
 
 | Project | What it shows |
 | --- | --- |
-| [eleicoes-apuracao](https://github.com/RafaelTomiazi/eleicoes-apuracao) | Statistical projection of the 2026 presidential count, ballot box by ballot box, with confidence intervals |
+| [eleicoes-apuracao](https://github.com/RafaelTomiazi/eleicoes-apuracao) | 2026 presidential count rebuilt ballot box by ballot box: 0.2 pp error at 30% counted vs 2.2 pp for the raw partial, out-of-sample test |
 | [fifa22-player-clustering](https://github.com/RafaelTomiazi/fifa22-player-clustering) | K-Means, Agglomerative Clustering and DBSCAN over ~17,000 FIFA 22 players |
 | [radar-solar-municipal](https://github.com/RafaelTomiazi/radar-solar-municipal) | Streamlit app on distributed solar generation by municipality (ANEEL, IBGE) |
 | [agente-autopecas-azure-foundry](https://github.com/RafaelTomiazi/agente-autopecas-azure-foundry) | Multi-agent assistant on Microsoft Foundry with Azure SQL |
